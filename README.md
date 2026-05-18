@@ -18,7 +18,7 @@ A Django REST backend with a small Streamlit interface for tracking paid subscri
 ```bash
 cd backend
 python -m venv venv
-venv\Scripts\activate
+.\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 pip install -r requirements-ai.txt
 python manage.py migrate
@@ -37,7 +37,7 @@ http://127.0.0.1:8000/api
 ```bash
 cd frontend_streamlit
 python -m venv venv
-venv\Scripts\activate
+.\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 streamlit run app.py
 ```
